@@ -1,0 +1,15 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Mac files
+.DS_Store
+
+# Build files
+dist/
+build/
