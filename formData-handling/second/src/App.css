@@ -1,0 +1,128 @@
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  border: 0;
+  text-align: left;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  padding: 32px 20px;
+  place-items: center;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse at 15% 15%, #e9e9ff 0, transparent 38%),
+    #f6f7fb;
+}
+
+.profile-card {
+  width: min(100%, 440px);
+  padding: 40px;
+  border: 1px solid #e6e8f0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 20px 55px rgb(34 42 74 / 9%);
+  box-sizing: border-box;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #5b5bd6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.profile-card h1 {
+  margin: 0;
+  color: #20243a;
+  font-size: 30px;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.intro {
+  margin: 10px 0 28px;
+  color: #72778b;
+  font-size: 15px;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-form label {
+  margin: 0 0 8px;
+  color: #30354b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile-form input {
+  width: 100%;
+  min-height: 48px;
+  margin: 0 0 20px;
+  padding: 0 14px;
+  border: 1px solid #dfe2eb;
+  border-radius: 9px;
+  background: #fff;
+  color: #252a3d;
+  font: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.profile-form input:focus {
+  border-color: #6767df;
+  outline: 3px solid rgb(103 103 223 / 15%);
+}
+
+.profile-form input[type="file"] {
+  height: auto;
+  padding: 10px;
+}
+
+.field-hint {
+  margin: -14px 0 24px;
+  color: #85899a;
+  font-size: 12px;
+}
+
+.profile-form button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 9px;
+  background: #5555cf;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 150ms ease;
+}
+
+.profile-form button:hover {
+  background: #4444b8;
+}
+
+.profile-form button:focus-visible {
+  outline: 3px solid rgb(85 85 207 / 30%);
+  outline-offset: 3px;
+}
+
+.form-message {
+  margin: 16px 0 0;
+  color: #45459f;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 28px 22px;
+  }
+}
